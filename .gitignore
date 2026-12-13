@@ -1,0 +1,6 @@
+.env
+.env.*
+*.log
+*.zip
+*.bak
+/includes/config.local.php
